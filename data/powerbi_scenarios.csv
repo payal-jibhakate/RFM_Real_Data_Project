@@ -1,0 +1,4 @@
+scenario,extra_revenue,discount_cost,net_revenue
+Base,101663.0,12197.0,89466.0
+High,153066.0,18381.0,134685.0
+Low,50656.0,6073.0,44583.0

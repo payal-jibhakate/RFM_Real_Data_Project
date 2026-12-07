@@ -1,0 +1,8 @@
+segment,customers,avg_recency,avg_frequency,avg_monetary,total_revenue,customers_pct,revenue_pct,action,discount,base_response,responders,extra_revenue,discount_cost,net_revenue
+At Risk,824,370.0,5.0,1735.5,1430052.9,14.1,8.7,Win-back email + 20% coupon,0.2,0.1,82.0,28692.0,5738.0,22954.0
+Champions,1278,20.1,16.9,8931.4,11414265.4,21.9,69.1,"Reward: early access, no discount",0.0,0.0,0.0,0.0,0.0,0.0
+Lost,1512,456.0,1.2,428.7,648252.2,25.9,3.9,"Low-cost email only, no discount",0.0,0.02,30.0,10290.0,0.0,10290.0
+Loyal,705,83.4,7.6,2589.0,1825268.1,12.1,11.0,Loyalty points + 10% coupon,0.1,0.1,70.0,23780.0,2378.0,21402.0
+Need Attention,648,109.2,2.1,828.4,536785.2,11.1,3.2,Reminder email + 10% coupon,0.1,0.05,32.0,12705.0,1270.0,11435.0
+New Customers,53,11.0,1.0,349.2,18509.4,0.9,0.1,Welcome offer: 15% on 2nd order,0.15,0.2,11.0,3842.0,576.0,3266.0
+Potential Loyalists,819,27.9,2.4,796.1,651986.1,14.0,3.9,Nudge: 10% on next order,0.1,0.08,66.0,22354.0,2235.0,20119.0

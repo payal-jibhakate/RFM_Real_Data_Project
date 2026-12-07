@@ -1,0 +1,22 @@
+segment,customers,total_orders,total_revenue,avg_order_value,action,discount,base_response,scenario,responders,extra_revenue,discount_cost,net_revenue
+At Risk,824,4087,1430052.92,349.9,Win-back email + 20% coupon,0.2,0.1,Low,41.0,14346.0,2869.0,11477.0
+Champions,1278,21662,11414265.35,526.93,"Reward: early access, no discount",0.0,0.0,Low,0.0,0.0,0.0,0.0
+Lost,1512,1890,648252.24,342.99,"Low-cost email only, no discount",0.0,0.02,Low,15.0,5145.0,0.0,5145.0
+Loyal,705,5373,1825268.09,339.71,Loyalty points + 10% coupon,0.1,0.1,Low,35.0,11890.0,1189.0,10701.0
+Need Attention,648,1352,536785.24,397.03,Reminder email + 10% coupon,0.1,0.05,Low,16.0,6352.0,635.0,5717.0
+New Customers,53,53,18509.41,349.23,Welcome offer: 15% on 2nd order,0.15,0.2,Low,5.0,1746.0,262.0,1484.0
+Potential Loyalists,819,1925,651986.1,338.69,Nudge: 10% on next order,0.1,0.08,Low,33.0,11177.0,1118.0,10059.0
+At Risk,824,4087,1430052.92,349.9,Win-back email + 20% coupon,0.2,0.1,Base,82.0,28692.0,5738.0,22954.0
+Champions,1278,21662,11414265.35,526.93,"Reward: early access, no discount",0.0,0.0,Base,0.0,0.0,0.0,0.0
+Lost,1512,1890,648252.24,342.99,"Low-cost email only, no discount",0.0,0.02,Base,30.0,10290.0,0.0,10290.0
+Loyal,705,5373,1825268.09,339.71,Loyalty points + 10% coupon,0.1,0.1,Base,70.0,23780.0,2378.0,21402.0
+Need Attention,648,1352,536785.24,397.03,Reminder email + 10% coupon,0.1,0.05,Base,32.0,12705.0,1270.0,11435.0
+New Customers,53,53,18509.41,349.23,Welcome offer: 15% on 2nd order,0.15,0.2,Base,11.0,3842.0,576.0,3266.0
+Potential Loyalists,819,1925,651986.1,338.69,Nudge: 10% on next order,0.1,0.08,Base,66.0,22354.0,2235.0,20119.0
+At Risk,824,4087,1430052.92,349.9,Win-back email + 20% coupon,0.2,0.1,High,124.0,43388.0,8678.0,34710.0
+Champions,1278,21662,11414265.35,526.93,"Reward: early access, no discount",0.0,0.0,High,0.0,0.0,0.0,0.0
+Lost,1512,1890,648252.24,342.99,"Low-cost email only, no discount",0.0,0.02,High,45.0,15435.0,0.0,15435.0
+Loyal,705,5373,1825268.09,339.71,Loyalty points + 10% coupon,0.1,0.1,High,106.0,36009.0,3601.0,32408.0
+Need Attention,648,1352,536785.24,397.03,Reminder email + 10% coupon,0.1,0.05,High,49.0,19454.0,1945.0,17509.0
+New Customers,53,53,18509.41,349.23,Welcome offer: 15% on 2nd order,0.15,0.2,High,16.0,5588.0,838.0,4750.0
+Potential Loyalists,819,1925,651986.1,338.69,Nudge: 10% on next order,0.1,0.08,High,98.0,33192.0,3319.0,29873.0
